@@ -3,12 +3,12 @@
   "scoring_profile": "HIGH_GROWTH_INFRA",
   "active_scoring_profile": "HIGH_GROWTH_INFRA",
   "best_5y_scoring_profile": "HIGH_GROWTH_INFRA",
-  "best_5y_cagr_pct": 25.45,
+  "best_5y_cagr_pct": 24.91,
   "execution_schedule": "Every NSE/BSE Working Day (Mon\u2013Fri) at 15:00:00 IST (3:00 PM IST)",
-  "inception_date": "2026-12-25",
-  "inception_timestamp_ist": "2026-12-25 15:00:00 IST",
-  "last_executed_timestamp_ist": "2026-12-25 22:13:50 IST",
-  "next_scheduled_timestamp_ist": "2026-12-28 15:00:00 IST",
+  "inception_date": "2026-12-29",
+  "inception_timestamp_ist": "2026-12-29 15:00:00 IST",
+  "last_executed_timestamp_ist": "2026-12-29 01:44:28 IST",
+  "next_scheduled_timestamp_ist": "2026-12-29 15:00:00 IST (Today)",
   "initial_capital_inr": 1000000.0,
   "invested_market_value_inr": 986507.8,
   "cash_balance_inr": 10750.15,
@@ -36,7 +36,7 @@
       "Fundamental Score": 73.5,
       "Technical Score": 18.0,
       "Analyst Rating": "ACCUMULATE",
-      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: -7.4% | 6M: -21.1% | 1Y: -23.6% | 2Y: -49.7%",
+      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: -7.4% | 6M: -21.1% | 1Y: -23.6% | 2Y: -51.1%",
       "Promoter % (2Y Trend)": "50.9% (-1.1% 2Y)",
       "FII % (2Y Trend)": "11.5% (+3.1% 2Y)",
       "DII % (2Y Trend)": "14.2% (+4.1% 2Y)"
@@ -59,7 +59,7 @@
       "Fundamental Score": 76.1,
       "Technical Score": 45.9,
       "Analyst Rating": "ACCUMULATE",
-      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: -11.3% | 6M: -2.4% | 1Y: -10.6% | 2Y: -17.8%",
+      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: -11.3% | 6M: -2.4% | 1Y: -10.6% | 2Y: -23.4%",
       "Promoter % (2Y Trend)": "53.6% (+0.3% 2Y)",
       "FII % (2Y Trend)": "11.3% (+1.9% 2Y)",
       "DII % (2Y Trend)": "10.6% (+2.4% 2Y)"
@@ -82,7 +82,7 @@
       "Fundamental Score": 78.3,
       "Technical Score": 29.2,
       "Analyst Rating": "HOLD",
-      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: +0.4% | 6M: -15.8% | 1Y: -35.3% | 2Y: -62.6%",
+      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: +0.4% | 6M: -15.8% | 1Y: -35.3% | 2Y: -62.4%",
       "Promoter % (2Y Trend)": "57.6% (+0.2% 2Y)",
       "FII % (2Y Trend)": "9.0% (+3.0% 2Y)",
       "DII % (2Y Trend)": "9.6% (+4.3% 2Y)"
@@ -105,7 +105,7 @@
       "Fundamental Score": 83.8,
       "Technical Score": 67.8,
       "Analyst Rating": "BUY",
-      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: +6.6% | 6M: -13.1% | 1Y: +30.5% | 2Y: +58.8%",
+      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: +6.6% | 6M: -13.1% | 1Y: +30.5% | 2Y: +58.0%",
       "Promoter % (2Y Trend)": "66.3% (+0.6% 2Y)",
       "FII % (2Y Trend)": "9.8% (+0.8% 2Y)",
       "DII % (2Y Trend)": "10.0% (+2.6% 2Y)"
@@ -128,7 +128,7 @@
       "Fundamental Score": 83.0,
       "Technical Score": 79.1,
       "Analyst Rating": "BUY",
-      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: -1.4% | 6M: +25.2% | 1Y: -3.0% | 2Y: -3.7%",
+      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: -1.4% | 6M: +25.2% | 1Y: -3.0% | 2Y: -7.9%",
       "Promoter % (2Y Trend)": "58.6% (+1.5% 2Y)",
       "FII % (2Y Trend)": "17.1% (+1.3% 2Y)",
       "DII % (2Y Trend)": "14.3% (+3.4% 2Y)"
@@ -151,7 +151,7 @@
       "Fundamental Score": 63.9,
       "Technical Score": 93.6,
       "Analyst Rating": "ACCUMULATE",
-      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: +17.4% | 6M: +22.7% | 1Y: +134.4% | 2Y: +181.5%",
+      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: +17.4% | 6M: +22.7% | 1Y: +134.4% | 2Y: +191.7%",
       "Promoter % (2Y Trend)": "54.6% (+1.1% 2Y)",
       "FII % (2Y Trend)": "9.7% (+2.0% 2Y)",
       "DII % (2Y Trend)": "11.6% (+2.6% 2Y)"
@@ -174,7 +174,7 @@
       "Fundamental Score": 86.2,
       "Technical Score": 75.2,
       "Analyst Rating": "BUY",
-      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: +5.9% | 6M: -8.0% | 1Y: +80.8% | 2Y: +169.8%",
+      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: +5.9% | 6M: -8.0% | 1Y: +80.8% | 2Y: +177.6%",
       "Promoter % (2Y Trend)": "60.1% (-0.1% 2Y)",
       "FII % (2Y Trend)": "15.4% (+4.8% 2Y)",
       "DII % (2Y Trend)": "14.5% (+1.9% 2Y)"
@@ -197,7 +197,7 @@
       "Fundamental Score": 80.4,
       "Technical Score": 33.8,
       "Analyst Rating": "BUY",
-      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: +3.8% | 6M: -25.8% | 1Y: -4.9% | 2Y: +28.6%",
+      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: +3.8% | 6M: -25.8% | 1Y: -4.9% | 2Y: +34.8%",
       "Promoter % (2Y Trend)": "53.4% (+1.2% 2Y)",
       "FII % (2Y Trend)": "21.7% (+5.0% 2Y)",
       "DII % (2Y Trend)": "13.7% (+2.4% 2Y)"
@@ -220,7 +220,7 @@
       "Fundamental Score": 83.2,
       "Technical Score": 31.6,
       "Analyst Rating": "HOLD",
-      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: -0.1% | 6M: -18.2% | 1Y: +15.8% | 2Y: +9.4%",
+      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: -0.1% | 6M: -18.2% | 1Y: +15.8% | 2Y: +6.2%",
       "Promoter % (2Y Trend)": "57.3% (+1.1% 2Y)",
       "FII % (2Y Trend)": "17.8% (+1.7% 2Y)",
       "DII % (2Y Trend)": "14.9% (+1.0% 2Y)"
@@ -243,7 +243,7 @@
       "Fundamental Score": 76.2,
       "Technical Score": 22.3,
       "Analyst Rating": "ACCUMULATE",
-      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: -5.3% | 6M: -20.9% | 1Y: -6.1% | 2Y: -48.5%",
+      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: -5.3% | 6M: -20.9% | 1Y: -6.1% | 2Y: -50.4%",
       "Promoter % (2Y Trend)": "60.7% (-0.4% 2Y)",
       "FII % (2Y Trend)": "16.9% (+1.7% 2Y)",
       "DII % (2Y Trend)": "13.9% (+2.8% 2Y)"
@@ -266,7 +266,7 @@
       "Fundamental Score": 79.9,
       "Technical Score": 60.1,
       "Analyst Rating": "ACCUMULATE",
-      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: +5.0% | 6M: -9.9% | 1Y: +68.0% | 2Y: +51.2%",
+      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: +5.0% | 6M: -9.9% | 1Y: +68.0% | 2Y: +51.1%",
       "Promoter % (2Y Trend)": "55.4% (-0.1% 2Y)",
       "FII % (2Y Trend)": "14.7% (+2.6% 2Y)",
       "DII % (2Y Trend)": "17.9% (+1.1% 2Y)"
@@ -289,7 +289,7 @@
       "Fundamental Score": 68.2,
       "Technical Score": 32.0,
       "Analyst Rating": "ACCUMULATE",
-      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: -4.5% | 6M: -34.6% | 1Y: +44.4% | 2Y: +63.0%",
+      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: -4.5% | 6M: -34.6% | 1Y: +44.4% | 2Y: +62.6%",
       "Promoter % (2Y Trend)": "65.2% (-0.7% 2Y)",
       "FII % (2Y Trend)": "13.2% (+3.7% 2Y)",
       "DII % (2Y Trend)": "11.5% (+1.8% 2Y)"
@@ -312,7 +312,7 @@
       "Fundamental Score": 69.6,
       "Technical Score": 57.1,
       "Analyst Rating": "ACCUMULATE",
-      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: +3.1% | 6M: -14.9% | 1Y: +58.9% | 2Y: +118.9%",
+      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: +3.1% | 6M: -14.9% | 1Y: +58.9% | 2Y: +114.6%",
       "Promoter % (2Y Trend)": "45.4% (-0.0% 2Y)",
       "FII % (2Y Trend)": "22.1% (+0.9% 2Y)",
       "DII % (2Y Trend)": "16.2% (+3.3% 2Y)"
@@ -335,7 +335,7 @@
       "Fundamental Score": 77.0,
       "Technical Score": 18.7,
       "Analyst Rating": "ACCUMULATE",
-      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: -4.0% | 6M: -28.6% | 1Y: -3.3% | 2Y: +0.9%",
+      "Price Trend (1M | 6M | 1Y | 2Y)": "1M: -4.0% | 6M: -28.6% | 1Y: -3.3% | 2Y: -1.7%",
       "Promoter % (2Y Trend)": "58.8% (-0.5% 2Y)",
       "FII % (2Y Trend)": "17.3% (+2.1% 2Y)",
       "DII % (2Y Trend)": "13.9% (+3.4% 2Y)"
@@ -343,7 +343,7 @@
   ],
   "trades_log": [
     {
-      "Execution Timestamp (IST)": "2026-12-25 15:00:00 IST",
+      "Execution Timestamp (IST)": "2026-12-29 15:00:00 IST",
       "Symbol": "ANANTRAJ",
       "Company": "Anant Raj Limited",
       "Action": "INITIAL_BUY_3PM_IST",
@@ -356,7 +356,7 @@
       "Order Rationales": "AI Score 66.72/100 | Fund 73.5/100 | Tech 18.0/100 (BEARISH (<200 DMA))"
     },
     {
-      "Execution Timestamp (IST)": "2026-12-25 15:00:00 IST",
+      "Execution Timestamp (IST)": "2026-12-29 15:00:00 IST",
       "Symbol": "BLUESTARCO",
       "Company": "Blue Star Limited",
       "Action": "INITIAL_BUY_3PM_IST",
@@ -369,7 +369,7 @@
       "Order Rationales": "AI Score 64.01/100 | Fund 76.1/100 | Tech 45.9/100 (CONSOLIDATING (>200 DMA))"
     },
     {
-      "Execution Timestamp (IST)": "2026-12-25 15:00:00 IST",
+      "Execution Timestamp (IST)": "2026-12-29 15:00:00 IST",
       "Symbol": "KAYNES",
       "Company": "Kaynes Technology India Limited",
       "Action": "INITIAL_BUY_3PM_IST",
@@ -382,7 +382,7 @@
       "Order Rationales": "AI Score 64.93/100 | Fund 78.3/100 | Tech 29.2/100 (BEARISH (<200 DMA))"
     },
     {
-      "Execution Timestamp (IST)": "2026-12-25 15:00:00 IST",
+      "Execution Timestamp (IST)": "2026-12-29 15:00:00 IST",
       "Symbol": "NETWEB",
       "Company": "Netweb Technologies India Limited",
       "Action": "INITIAL_BUY_3PM_IST",
@@ -395,7 +395,7 @@
       "Order Rationales": "AI Score 82.58/100 | Fund 83.8/100 | Tech 67.8/100 (BULLISH (>50 & 200 DMA))"
     },
     {
-      "Execution Timestamp (IST)": "2026-12-25 15:00:00 IST",
+      "Execution Timestamp (IST)": "2026-12-29 15:00:00 IST",
       "Symbol": "PERSISTENT",
       "Company": "Persistent Systems Limited",
       "Action": "INITIAL_BUY_3PM_IST",
@@ -408,7 +408,7 @@
       "Order Rationales": "AI Score 71.26/100 | Fund 83.0/100 | Tech 79.1/100 (BULLISH (>50 & 200 DMA))"
     },
     {
-      "Execution Timestamp (IST)": "2026-12-25 15:00:00 IST",
+      "Execution Timestamp (IST)": "2026-12-29 15:00:00 IST",
       "Symbol": "SYRMA",
       "Company": "Syrma SGS Technology Limited",
       "Action": "INITIAL_BUY_3PM_IST",
@@ -421,7 +421,7 @@
       "Order Rationales": "AI Score 55.86/100 | Fund 63.9/100 | Tech 93.6/100 (BULLISH (>50 & 200 DMA))"
     },
     {
-      "Execution Timestamp (IST)": "2026-12-25 15:00:00 IST",
+      "Execution Timestamp (IST)": "2026-12-29 15:00:00 IST",
       "Symbol": "TDPOWERSYS",
       "Company": "TD Power Systems Limited",
       "Action": "INITIAL_BUY_3PM_IST",
@@ -434,7 +434,7 @@
       "Order Rationales": "AI Score 72.81/100 | Fund 86.2/100 | Tech 75.2/100 (BULLISH (>50 & 200 DMA))"
     },
     {
-      "Execution Timestamp (IST)": "2026-12-25 15:00:00 IST",
+      "Execution Timestamp (IST)": "2026-12-29 15:00:00 IST",
       "Symbol": "CUMMINSIND",
       "Company": "Cummins India Limited",
       "Action": "INITIAL_BUY_3PM_IST",
@@ -447,7 +447,7 @@
       "Order Rationales": "AI Score 74.45/100 | Fund 80.4/100 | Tech 33.8/100 (BEARISH (<200 DMA))"
     },
     {
-      "Execution Timestamp (IST)": "2026-12-25 15:00:00 IST",
+      "Execution Timestamp (IST)": "2026-12-29 15:00:00 IST",
       "Symbol": "CGPOWER",
       "Company": "CG Power and Industrial Solutions Limited",
       "Action": "INITIAL_BUY_3PM_IST",
@@ -460,7 +460,7 @@
       "Order Rationales": "AI Score 63.71/100 | Fund 83.2/100 | Tech 31.6/100 (BEARISH (<200 DMA))"
     },
     {
-      "Execution Timestamp (IST)": "2026-12-25 15:00:00 IST",
+      "Execution Timestamp (IST)": "2026-12-29 15:00:00 IST",
       "Symbol": "TRIL",
       "Company": "Transformers and Rectifiers (India) Limited",
       "Action": "INITIAL_BUY_3PM_IST",
@@ -473,7 +473,7 @@
       "Order Rationales": "AI Score 66.48/100 | Fund 76.2/100 | Tech 22.3/100 (BEARISH (<200 DMA))"
     },
     {
-      "Execution Timestamp (IST)": "2026-12-25 15:00:00 IST",
+      "Execution Timestamp (IST)": "2026-12-29 15:00:00 IST",
       "Symbol": "APARINDS",
       "Company": "APAR Industries Limited",
       "Action": "INITIAL_BUY_3PM_IST",
@@ -486,7 +486,7 @@
       "Order Rationales": "AI Score 64.67/100 | Fund 79.9/100 | Tech 60.1/100 (BEARISH (<200 DMA))"
     },
     {
-      "Execution Timestamp (IST)": "2026-12-25 15:00:00 IST",
+      "Execution Timestamp (IST)": "2026-12-29 15:00:00 IST",
       "Symbol": "KIRLOSENG",
       "Company": "Kirloskar Oil Engines Limited",
       "Action": "INITIAL_BUY_3PM_IST",
@@ -499,7 +499,7 @@
       "Order Rationales": "AI Score 65.27/100 | Fund 68.2/100 | Tech 32.0/100 (BEARISH (<200 DMA))"
     },
     {
-      "Execution Timestamp (IST)": "2026-12-25 15:00:00 IST",
+      "Execution Timestamp (IST)": "2026-12-29 15:00:00 IST",
       "Symbol": "HITACHIEN",
       "Company": "Hitachi Energy India Limited",
       "Action": "INITIAL_BUY_3PM_IST",
@@ -512,7 +512,7 @@
       "Order Rationales": "AI Score 72.86/100 | Fund 69.6/100 | Tech 57.1/100 (BEARISH (<200 DMA))"
     },
     {
-      "Execution Timestamp (IST)": "2026-12-25 15:00:00 IST",
+      "Execution Timestamp (IST)": "2026-12-29 15:00:00 IST",
       "Symbol": "POLYCAB",
       "Company": "Polycab India Limited",
       "Action": "INITIAL_BUY_3PM_IST",
@@ -527,8 +527,8 @@
   ],
   "nav_history": [
     {
-      "date": "2026-12-25",
-      "timestamp_ist": "2026-12-25 15:00:00 IST",
+      "date": "2026-12-29",
+      "timestamp_ist": "2026-12-29 15:00:00 IST",
       "gross_nav_inr": 1000000.0,
       "net_nav_inr": 997257.95,
       "benchmark_nav_inr": 1000000.0,
@@ -537,8 +537,8 @@
       "note": "Inception 3:00 PM IST portfolio deployment"
     },
     {
-      "date": "2026-12-25",
-      "timestamp_ist": "2026-12-25 22:13:50 IST",
+      "date": "2026-12-29",
+      "timestamp_ist": "2026-12-29 01:44:28 IST",
       "gross_nav_inr": 1000000.0,
       "net_nav_inr": 997257.95,
       "benchmark_nav_inr": 1000000.0,
